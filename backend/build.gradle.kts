@@ -18,7 +18,7 @@ dependencies {
 
     implementation("com.google.guava:guava:33.8.0-jre")
     implementation("com.amazonaws:aws-lambda-java-core:1.4.1")
-    implementation("com.amazonaws:aws-lambda-java-events:3.16.1")
+    implementation("com.amazonaws:aws-lambda-java-events:3.17.0")
     implementation("software.amazon.lambda:powertools-logging:$powertoolsVersion")
     implementation("software.amazon.lambda:powertools-metrics:$powertoolsVersion")
 }
